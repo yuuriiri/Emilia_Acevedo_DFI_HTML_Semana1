@@ -1,0 +1,107 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff8ef;
+    margin: 0;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+section {
+    padding: 20px;
+    background-color: #FFF0D9;
+    border: #2B1B4E 1px solid;
+    border-radius: 5%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+article {
+    border-radius: 12px;
+    padding: 20px;
+    background-color: #FFF0D9;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+article:nth-child(even) {
+    background-color: #F5E6FF;
+    border: 1px solid #723EC3;
+}
+
+article:nth-child(odd) {
+    background-color: #fffbf5;
+    border: 1px solid #c8af89;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 20;
+    padding: 0;
+}
+
+.navbar a {
+    color: #2B1B4E;
+    text-decoration: none;
+    font-family: "VT323", monospace;
+    font-size: 22px;
+}
+
+.navbar a:hover {
+    color: #c56eff;
+}
+
+h1 {
+    color: #2B1B4E;
+    font-size: 35px;
+    font-family: "Press Start 2P", monospace;
+    margin: 15px auto;
+    max-width: 1000px;
+    text-align: center;
+}
+
+h2 {
+    color: #403751;
+    font-size: 32px;
+    font-family: "VT323", monospace;
+    margin: 0 auto;
+    max-width: 1000px;
+    text-align: center;
+}
+
+p {
+    color: #585264;
+    font-size: 16px;
+    font-family: "Share Tech Mono", monospace;
+    margin: 0 auto;
+    max-width: 1000px;
+    text-align: center;
+}
+
+figure {
+    margin: 20px auto;
+    text-align: center;
+    font-family: "VT323", monospace;
+    font-size: 20px;
+}
+
+img {
+    max-width: 40%;
+    height: auto;
+    border-radius: 8px;
+    filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.5));
+}
+
+footer {
+    padding: 20px;
+    margin: 20px auto;
+    text-align: center;
+    color: #F5E6FF;
+    font-size: 14px;
+    border-top: #ddd 1px solid;
+}
