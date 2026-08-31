@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +16,7 @@
 
 <body>
     <header id="inicio">
-        <h1>Bienvenidos a RetroGaming</h1>
+        <h1>Bienvenidos a <span class="color-especial">RetroGaming</span></h1>
         <p>Somos una tienda que se dedica a vender consolas portatiles retro.</p>
         <p>Trae de vuelta los juegos clasicos y llevalos contigo!</p>
     </header>
@@ -28,9 +29,10 @@
         </ul>
     </nav>
 
-    <section id="productos">
+    <section>
         <h2>Productos destacados</h2>
         <p>Aqui tenemos la lista de nuestros productos destacados:</p>
+    <div id="productos" class="productos-grid">
         <article>
             <figure>
                 <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Nintendo-Game-Boy-Advance-Purple-FL.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"
@@ -50,14 +52,20 @@
             <p>Primera generación de la PlayStation Portátil de Sony, lanzada en 2004. Equipo reacondicionado con
                 pantalla de alta calidad, ideal para juegos, música y video en un solo dispositivo.</p>
         </article>
+
+        <article>
+            <figure>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Nintendo-Game-Boy-Color-FL.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"
+                    alt="Consola Game Boy Color, vista frontal" title="Game Boy Color" loading="lazy">
+                <figcaption>Game Boy Color - $90.000</figcaption>
+            </figure>
+            <p>Consola portátil lanzada por Nintendo en 1998. Esta unidad reacondicionada conserva su pantalla y carcasa
+                en muy buen estado, ideal para revivir los clásicos de plataformas y RPG de la época.</p>
+        </article>
+    </div>  
     </section>
 
     <footer id="contactos">
-        <nav class="navbar">
-        <ul>
-            <li><a href="#inicio">Inicio</a></li>
-        </ul>
-    </nav>
     <p>© 2024 RetroGaming. Todos los derechos reservados.</p>
     <p>Av. Ejemplo 120, Santiago, Chile</p>
     <p>+56 9 0000 0000</p>
